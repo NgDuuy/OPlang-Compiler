@@ -152,7 +152,7 @@ The destructor:
 
 ### Character Set
 
-The character set of OPLang is ASCII. Blank (`' '`), tab (`'\t'`), form feed (i.e., the ASCII FF) (`'\f'`), carriage return (i.e., the ASCII CR – `'\r'`) and newline (i.e., the ASCII LF – `'\n'`) are whitespace characters. The `'\n'` is used as newline character in OPLang.  
+The character set of OPLang is ASCII. Blank (`  '`), tab (`'\t'`), form feed (i.e., the ASCII FF) (`'\f'`), carriage return (i.e., the ASCII CR – `'\r'`) and newline (i.e., the ASCII LF – `'\n'`) are whitespace characters. The `'\n'` is used as newline character in OPLang.  
 
 This definition of lines can be used to determine the line numbers produced by an OPLang compiler.
 
@@ -188,11 +188,11 @@ Identifiers begin with a letter (A-Z or a-z) or underscore (`_`), and may contai
 
 The following character sequences are reserved as keywords and cannot be used as identifiers:
 
-| **boolean** | **break** | **class** | **continue** | **do** | **else** |
-|-------------|-----------|-----------|--------------|--------|----------|
-| **extends** | **float** | **if**    | **int**      | **new** | **string** |
-| **then**    | **for**   | **return**| **true**     | **false** | **void** |
-| **nil**     | **this**  | **final** | **static**   | **to** | **downto** |
+| **boolean** | **break** | **class** | **continue** | **do**    | **else**   |
+|-------------|-----------|-----------|--------------|-----------|------------|
+| **extends** | **float** | **if**    | **int**      | **new**   | **string** |
+| **then**    | **for**   | **return**| **true**     | **false** | **void**   |
+| **nil**     | **this**  | **final** | **static**   | **to**    | **downto** |
 
 ### Operator
 
@@ -206,7 +206,7 @@ The following is a list of **valid** operators along with their meaning:
 | `!=`         | Not equal                | `==`         | Equal                      |
 | `<`          | Less than                | `>`          | Greater than               |
 | `<=`         | Less than or equal       | `>=`         | Greater than or equal      |
-| `\|\|`         | Logical OR               | `&&`         | Logical AND                |
+| `\|\|`       | Logical OR               | `&&`         | Logical AND                |
 | `!`          | Logical NOT              | `^`          | Concatenation              |
 | `new`        | Object creation          |              |                            |
 
@@ -477,7 +477,7 @@ The keyword `this` expresses the current object of the enclosing class. The type
 The order of precedence for operators is listed from highest to lowest:
 
 | **Operator**         | **Associativity** |
-|-----------------------|-------------------|
+|----------------------|-------------------|
 | `new`                | right             |
 | `.`                  | left              |
 | `[ ]`                | left              |
@@ -486,7 +486,7 @@ The order of precedence for operators is listed from highest to lowest:
 | `^`                  | left              |
 | `*`, `/`, `\`, `%`   | left              |
 | `+`, `-` (binary)    | left              |
-| `&&`, `\|\|`           | left              |
+| `&&`, `\|\|`         | left              |
 | `==`, `!=`           | none              |
 | `<`, `>`, `<=`, `>=` | none              |
 

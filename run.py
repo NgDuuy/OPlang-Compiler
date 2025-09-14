@@ -79,7 +79,7 @@ class OPLangBuilder:
         self.venv_dir = self.root_dir / "venv"
 
         self.antlr_version = "4.13.2"
-        self.antlr_jar = f"antlr-{self.antlr_version}-complete.jar"
+        self.antlr_jar = f"antlr-4.13.2-complete.jar"
         self.antlr_url = f"https://www.antlr.org/download/{self.antlr_jar}"
 
         self.python_version = "3.12"
